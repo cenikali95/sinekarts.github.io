@@ -315,8 +315,8 @@ function App() {
               <Phone className="w-10 h-10 mb-4" />
               <h3 className="text-xl font-semibold mb-2">Telefon</h3>
               <p className="text-sky-100 mb-1">Bizi direkt arayın</p>
-              <a href="tel:+905356801021" className="text-2xl font-bold hover:text-sky-200 transition-colors">
-                0535 680 10 21
+              <a href="tel:+905522623753" className="text-2xl font-bold hover:text-sky-200 transition-colors">
+                0552 262 37 53
               </a>
               <p className="text-sky-100 mb-1 mt-2">Diğer numaramız</p>
               <a href="tel:+905363422496" className="text-2xl font-bold hover:text-sky-200 transition-colors">
